@@ -62,3 +62,9 @@ async function fetchWeather() {
         getWeatherData(geocodeData.lon, geocodeData.lat);
     }
 }
+
+document.getElementById("search").addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        fetchWeather();
+    }
+});
