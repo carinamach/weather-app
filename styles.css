@@ -15,7 +15,7 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.336); /* Justera alpha för önskad mörkhet */
+  background: rgba(0, 0, 0, 0.233); /* Justera alpha för önskad mörkhet */
   z-index: 0;
   pointer-events: none;
 }
